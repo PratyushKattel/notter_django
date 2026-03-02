@@ -1,6 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Create / Edit Note{% endblock %}
+
+{% block content %}
 <h2>Create / Edit Note</h2>
 <form method="POST">
     {% csrf_token %}
     {{ form.as_p }}
     <button type="submit">Save</button>
 </form>
+<p><a href="{% url 'dashboard' %}">Back to Dashboard</a></p>
+<footer>Made with ❤️ by Pratyush Kattel</footer>
+{% endblock %}
